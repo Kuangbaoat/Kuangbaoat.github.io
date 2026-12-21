@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+ <defs>
+  <linearGradient id="case" x1="0" y1="0" x2=".24" y2="1"><stop stop-color="#208471"/><stop offset="1" stop-color="#042824"/></linearGradient>
+  <linearGradient id="glass" x1=".3" y1="0" x2=".75" y2="1"><stop stop-color="#081b1a"/><stop offset="1" stop-color="#193d38"/></linearGradient>
+  <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b2ffd9"/><stop offset="1" stop-color="#70d9a5"/></linearGradient>
+ </defs>
+ <path fill="url(#case)" d="M50 3C89 3 97 11 97 50S89 97 50 97 3 89 3 50 11 3 50 3Z"/>
+ <path fill="url(#glass)" stroke="#236356" d="M50 10C81 10 87 16 87 47S81 84 50 84 13 78 13 47 19 10 50 10Z"/>
+ <path d="M27 36L44 48 27 60" stroke="url(#ink)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <rect x="49" y="57" width="23" height="6" rx="3" fill="#faf9ee"/>
+ <rect x="68" y="21" width="9" height="2.5" rx="1.25" fill="#a2ffcc"/>
+</svg>

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://kuangbaoat.github.io/shelldock/privacy.html">
+<title>隐私政策 · ShellDock</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/site.css"></head>
+<body><div class="wrap"><header><a class="logo" href="index.html"><img alt="" src="assets/mark.svg">ShellDock</a>
+<nav><a class="wide" href="index.html#features">功能</a><a class="secondary" href="index.html#help">帮助</a>
+<a href="privacy.html">隐私</a><a class="lang" href="privacy-en.html">EN</a></nav></header><main><article><div class="eyebrow">SHELLDOCK / PRIVACY</div><h1>隐私政策</h1><p class="date">更新于 2026 年 12 月 21 日</p><p class="summary">ShellDock 直接连接你选择的服务器。正式版的友盟+ 使用统计默认开启。可随时在「设置 → 使用统计」中关闭，不影响其他功能。</p>
+<h2>1. 本机保存哪些信息</h2><p>主机及 SMB 配置、收藏、会话名称、目录、运行记录与部分命令输出、采样和告警记录默认保存在本机。密码、私钥和相关密钥材料使用系统钥匙串保护。应用锁通过系统验证身份，ShellDock 不获取你的面容或指纹。</p>
+<h2>2. 连接、文件与自动化</h2><p>使用 SSH、Mosh、SFTP、SMB 或端口转发时，设备会与指定的服务器交换必要的认证信息、命令、文件及网络流量。服务器可记录操作。局域网权限用于发现和访问本地设备。服务器计划会在目标主机保存脚本、计划和日志，卸载应用不会自动移除它们。</p><p>传输队列会在本机暂存文件。删除主机后，已完成且尚未另存的下载仍会保留，未完成的上传可能在服务器留下临时文件。阅读 Markdown 时，网络图片来源可以看到你的 IP 地址，可在「设置 → 文件与传输」中关闭自动加载。</p>
+<h2>3. 同步、备份与通知</h2><p>启用备份或同步后，加密配置会写入你授权的目录。使用 iCloud 云盘时，Apple 提供文件同步。配置可能包含主机地址、命令和备注，不包含 SSH 或 SMB 密码和私钥。断开同步不会删除已有备份。</p><p>配对监控节点后，节点会接收主机标识、名称、指纹、阈值及通知令牌等信息。经授权后，Apple 推送的告警可能包含主机名、时间和指标。你可以取消配对，并在系统设置中关闭通知。</p>
+<h2>4. 可选的友盟+使用统计</h2><p>仅 Release 构建启用友盟+，默认开启。Debug 构建不采集使用统计。开启时，ShellDock 在进入前台后自动初始化友盟同欣（北京）科技有限公司提供的友盟+移动统计 SDK，用于了解启动、使用时长、留存和四个主标签的使用情况。你可在「设置 → 使用统计」随时关闭，关闭后停止统计，不影响核心功能。该选择仅适用于本设备，关闭后再次启动仍保持关闭。</p><p>SDK 可能处理设备标识符（如 IDFV、OpenUDID 和友盟设备标识）、IP 地址、网络状态、设备型号、系统及应用版本、语言、时区、分发渠道和使用事件，用于设备去重与汇总。应用关闭广告归因和自动页面采集，不主动提供广告标识符、精确位置或账户身份。统计事件不包含主机地址、命令、文件、凭据或反馈内容。</p><p>友盟+处理信息的方式、保存期限及权利申请渠道请参阅<a href="https://www.umeng.com/policy.html">友盟+隐私权政策</a>。关闭统计不会自动删除先前已处理的数据。如需协助，请联系开发者。</p>
+<h2>5. 购买、分享和邮件反馈</h2><p>购买通过 Apple 处理，ShellDock 使用 StoreKit 核验权益，不接收银行卡信息。导出的报告可能含主机名、路径和输出，分享前请检查内容。</p><p>反馈邮件仅在你确认发送后交给邮件服务和开发者。我们使用发件邮箱、邮件正文、你附加的内容及应用和系统版本处理问题、回复建议。请勿发送密码、私钥或生产数据。</p>
+<p>在应用内打开官网、隐私政策或用户协议时，ShellDock 会向 GitHub Pages 请求对应页面和资源。请求不附带主机配置、凭据或反馈内容。页面无法加载时，应用会显示内置副本。</p>
+<h2>6. 保存和管理数据</h2><p>你可以在应用中删除主机、传输记录和本机数据，或在所选文件夹删除备份。远端记录请在对应服务器管理。反馈邮件仅在处理问题及必要跟进期间保留，法律另有要求的除外。需要查询、更正、删除或撤回授权，请<a href="mailto:kuangbaoat@163.com">发送邮件联系 ShellDock 开发者</a>。</p>
+<h2>7. 政策更新</h2><p>如处理目的、涉及的信息或合作方发生重要变化，我们会更新本页并在需要时重新征求同意。未成年人请在监护人指导下使用。</p></article></main><footer><span>© ShellDock</span><nav><a href="privacy.html">隐私政策</a><a href="terms.html">用户协议</a><a href="mailto:kuangbaoat@163.com">邮件联系</a></nav></footer></div></body></html>
